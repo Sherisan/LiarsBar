@@ -1,0 +1,17 @@
+{
+  "name": "liars-bar",
+  "version": "0.1.0",
+  "description": "Liar's Deck betting game — Game API + frontend with a pluggable RNG (demo now, certified RNG later).",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

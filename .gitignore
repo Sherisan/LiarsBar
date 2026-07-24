@@ -1,0 +1,12 @@
+node_modules/
+*.log
+.env
+.DS_Store
+
+# .NET
+dotnet/bin/
+dotnet/obj/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/

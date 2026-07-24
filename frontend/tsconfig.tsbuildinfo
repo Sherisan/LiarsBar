@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/eventlog.tsx","./src/components/header.tsx","./src/components/ladderpanel.tsx","./src/components/matchpanel.tsx","./src/components/playerseat.tsx","./src/components/playingcard.tsx","./src/components/tabs.tsx"],"errors":true,"version":"5.9.3"}
